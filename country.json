@@ -1,0 +1,538 @@
+{
+  "name": "Myanmar",
+  "slug": "myanmar",
+  "iso2": "MM",
+  "accent": "#FECB00",
+  "capital": "Naypyidaw",
+  "officialName": "Republic of the Union of Myanmar",
+  "tagline": "Union Government desks for Naypyidaw, Yangon, and the states",
+  "population": "About 54 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Burmese",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Routes forms to the Union ministry that holds the portfolio, including Immigration and Population",
+    "Uses real states, regions, districts, and townships instead of placeholder provinces",
+    "Explains GAD household-list steps alongside the social pension and basic-education exam board"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "immigration-population",
+    "planning-finance",
+    "home-affairs",
+    "social-welfare"
+  ],
+  "nationalFocus": "Township-level routing into the Union ministries that actually issue household, school, health, and tax papers.",
+  "geo": {
+    "levels": [
+      "State or Region",
+      "District",
+      "Township"
+    ],
+    "regions": [
+      {
+        "name": "Naypyidaw Union Territory",
+        "districts": [
+          {
+            "name": "Ottarathiri",
+            "areas": [
+              "Ottarathiri",
+              "Tatkon road"
+            ]
+          },
+          {
+            "name": "Pyinmana",
+            "areas": [
+              "Pyinmana",
+              "Lewe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yangon Region",
+        "districts": [
+          {
+            "name": "Yangon West",
+            "areas": [
+              "Kyauktada",
+              "Lanmadaw",
+              "Latha"
+            ]
+          },
+          {
+            "name": "Yangon North",
+            "areas": [
+              "Insein",
+              "Kamayut",
+              "Mayangone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mandalay Region",
+        "districts": [
+          {
+            "name": "Mandalay",
+            "areas": [
+              "Chanayethazan",
+              "Mahaaungmye",
+              "Amarapura"
+            ]
+          },
+          {
+            "name": "Pyin Oo Lwin",
+            "areas": [
+              "Pyin Oo Lwin",
+              "Madaya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shan State",
+        "districts": [
+          {
+            "name": "Taunggyi",
+            "areas": [
+              "Taunggyi",
+              "Nyaungshwe"
+            ]
+          },
+          {
+            "name": "Lashio",
+            "areas": [
+              "Lashio",
+              "Hseni"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ayeyarwady Region",
+        "districts": [
+          {
+            "name": "Pathein",
+            "areas": [
+              "Pathein",
+              "Ngapudaw"
+            ]
+          },
+          {
+            "name": "Hinthada",
+            "areas": [
+              "Hinthada",
+              "Zalun"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Unitary republic under the 2008 Constitution, with executive power exercised by the President through the Union Government of about thirty-one ministries seated in Naypyidaw.",
+  "executive": "President Min Aung Hlaing leads the Union Government and the second Min Aung Hlaing cabinet. The Commander-in-Chief appoints the ministers of Defence, Home Affairs, and Border Affairs. Checked 2 December 2026 against the current heads-of-government list and the cabinet page cited below.",
+  "repoDescription": "Citizen service desk for the Republic of the Union of Myanmar, aimed at the Union Government in Naypyidaw and ministries such as Immigration and Population, Health, and Social Welfare, Relief and Resettlement.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Union_Government_of_Myanmar",
+    "https://myanmar.gov.mm/provisional-government-office"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "Union ministry responsible for public hospitals, township health departments, maternal and child health, and the national expanded programme on immunization.",
+      "services": [
+        {
+          "name": "Township health-department registration",
+          "description": "Open or update a household file at the township health department that covers your ward or village tract."
+        },
+        {
+          "name": "Maternal and child health card",
+          "description": "Request the maternal and child health record used by station hospitals and rural health centres."
+        },
+        {
+          "name": "Public hospital referral letter",
+          "description": "Ask a station hospital for a referral into a Yangon or Mandalay specialist unit."
+        }
+      ],
+      "commonIssues": [
+        "Lost maternal and child health card",
+        "Referral hospital will not accept a township letter",
+        "Immunization entry missing from the household book"
+      ],
+      "documentTips": [
+        "Bring the household list extract and the patient's citizenship scrutiny card if one has been issued.",
+        "Hospital letters should show the township health department stamp and the date of the last visit."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Replace a maternal and child health card",
+          "steps": [
+            {
+              "title": "Find the township desk",
+              "body": "Use the state or region, district, and township picker so the request reaches the health department that holds the birth record."
+            },
+            {
+              "title": "Match the household list",
+              "body": "The child's name must match the General Administration Department household list, including the father's and mother's names."
+            },
+            {
+              "title": "Collect the reissued card",
+              "body": "The township health department returns the card for the rural health centre or station hospital file."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Union ministry for basic education schools, the matriculation examination, and teacher postings across states and regions.",
+      "services": [
+        {
+          "name": "Matriculation exam admission",
+          "description": "Register a Grade 11 student for the national matriculation examination through the township education office."
+        },
+        {
+          "name": "School transfer between townships",
+          "description": "Move a basic-education pupil when the household list changes district or township."
+        },
+        {
+          "name": "Teacher appointment verification",
+          "description": "Confirm a basic-education teacher posting letter before a school accepts the transfer."
+        }
+      ],
+      "commonIssues": [
+        "Matriculation roll number does not match the school",
+        "Transfer refused because the household list is old",
+        "Leaving certificate uses a different name spelling"
+      ],
+      "documentTips": [
+        "School leaving certificates must carry the township education officer's seal.",
+        "Name order on the exam form has to follow the citizenship scrutiny card or household list."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register for the matriculation examination",
+          "steps": [
+            {
+              "title": "Confirm the school code",
+              "body": "The township education office needs the basic-education school name and the student's current grade."
+            },
+            {
+              "title": "Attach identity papers",
+              "body": "Upload the household list extract and the previous year's school attendance certificate."
+            },
+            {
+              "title": "Keep the admission slip",
+              "body": "The slip shows the exam centre, which may be in another township of the same district."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "immigration-population",
+      "name": "Ministry of Immigration and Population",
+      "icon": "Plane",
+      "description": "Union ministry that issues citizenship scrutiny cards, stay permits for foreign residents, and the population registers used by township immigration offices.",
+      "services": [
+        {
+          "name": "Citizenship scrutiny card application",
+          "description": "Apply for or replace the citizenship scrutiny card at the township immigration office."
+        },
+        {
+          "name": "Household stay-permit check",
+          "description": "Foreign residents confirm the stay stamp recorded against the household where they live."
+        },
+        {
+          "name": "Certificate of identity for travel",
+          "description": "Request the identity paper used when a full passport booklet is not the right document."
+        }
+      ],
+      "commonIssues": [
+        "Scrutiny card delayed after a township move",
+        "Name on the card differs from the school leaving certificate",
+        "Stay stamp missing after a border entry"
+      ],
+      "documentTips": [
+        "Bring the household list and both parents' scrutiny cards for a first application.",
+        "Lost-card files need the report number from the township police station before immigration will print a replacement."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a citizenship scrutiny card",
+          "steps": [
+            {
+              "title": "Start at the township immigration office",
+              "body": "Select the township on your household list. A Yangon West file is not accepted in Naypyidaw."
+            },
+            {
+              "title": "Submit photos and the household extract",
+              "body": "The office checks the village tract or ward against the General Administration Department book."
+            },
+            {
+              "title": "Collect the card in person",
+              "body": "The applicant, or a parent for a minor, signs the register when the card is issued."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "planning-finance",
+      "name": "Ministry of Planning and Finance",
+      "icon": "Receipt",
+      "description": "Union ministry housing the Internal Revenue Department and the budget offices that assess commercial tax and income tax on businesses.",
+      "services": [
+        {
+          "name": "Commercial tax registration",
+          "description": "Register a shop or company with the Internal Revenue Department township office for commercial tax."
+        },
+        {
+          "name": "Income-tax clearance for tenders",
+          "description": "Request a tax-clearance letter before bidding on a Union or region government contract."
+        },
+        {
+          "name": "Taxpayer account update",
+          "description": "Change the business address when the shop moves to another township."
+        }
+      ],
+      "commonIssues": [
+        "Commercial-tax number rejected at the bank",
+        "Clearance letter older than the tender window",
+        "Branch still filed under the old township"
+      ],
+      "documentTips": [
+        "Company extracts from the Directorate of Investment and Company Administration must match the tax name.",
+        "Keep the last commercial-tax receipt; the township office asks for it when the address changes."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register for commercial tax",
+          "steps": [
+            {
+              "title": "Choose the township revenue office",
+              "body": "The Internal Revenue Department office follows the township where the shop is recorded, not the owner's hometown."
+            },
+            {
+              "title": "File the business papers",
+              "body": "Attach the company or sole-prop extract and the household list of the owner or manager."
+            },
+            {
+              "title": "Use the registration number on invoices",
+              "body": "The number issued by the township office is the one banks and tender boards expect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "Union ministry that directs the General Administration Department, the Myanmar Police Force, and the township administrators who keep household lists.",
+      "services": [
+        {
+          "name": "Household list extract",
+          "description": "Request a certified extract of the household list from the ward or village-tract administrator."
+        },
+        {
+          "name": "Township recommendation letter",
+          "description": "Ask the township administrator for the recommendation other ministries require before they open a file."
+        },
+        {
+          "name": "Police extract for a lost document",
+          "description": "File a lost-document report at the township police station and collect the extract."
+        }
+      ],
+      "commonIssues": [
+        "Household list still shows a person who moved away",
+        "Recommendation letter rejected as too old",
+        "Police extract missing the report number"
+      ],
+      "documentTips": [
+        "Ward administrators usually ask every adult in the household to be listed before they stamp an extract.",
+        "Police extracts should name the document type, the approximate date of loss, and the township."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a household-list extract",
+          "steps": [
+            {
+              "title": "Visit the ward or village tract",
+              "body": "The administrator who holds the book is the one named on your last extract, inside the township you selected."
+            },
+            {
+              "title": "Correct the members first",
+              "body": "Births, deaths, and people who left the house have to be written in before a clean extract is issued."
+            },
+            {
+              "title": "Carry the extract to the next ministry",
+              "body": "Immigration, education, and health desks all ask for this paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-welfare",
+      "name": "Ministry of Social Welfare, Relief and Resettlement",
+      "icon": "HandHeart",
+      "description": "Union ministry for the social pension, disaster relief lists, and rehabilitation services for older people and persons with disabilities.",
+      "services": [
+        {
+          "name": "Social pension enrolment",
+          "description": "Apply for the social pension through the township social welfare office once the age and household tests are met."
+        },
+        {
+          "name": "Disability support assessment",
+          "description": "Book an assessment so a disability-related cash or care file can be opened."
+        },
+        {
+          "name": "Relief-list registration after a disaster",
+          "description": "Ask to be added to the township relief list after flooding, fire, or displacement."
+        }
+      ],
+      "commonIssues": [
+        "Pension stopped after a township move",
+        "Age on the scrutiny card does not match the household list",
+        "Relief payment collected by the wrong household"
+      ],
+      "documentTips": [
+        "The social welfare office wants the household-list extract and the scrutiny card together.",
+        "Disability files need the township medical board note, not only a private clinic letter."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol for the social pension",
+          "steps": [
+            {
+              "title": "Check the age rule at the township office",
+              "body": "The social welfare officer confirms the age against the scrutiny card before opening a pension file."
+            },
+            {
+              "title": "Name the household that will receive payment",
+              "body": "The pay point follows the ward or village tract on the household list."
+            },
+            {
+              "title": "Confirm the first payment window",
+              "body": "The township office tells you which month the pension list includes the new name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Livestock and Irrigation",
+      "icon": "Wheat",
+      "description": "Union ministry for farmer registration, irrigation schedules, livestock movement papers, and seed distribution in the districts.",
+      "services": [
+        {
+          "name": "Farmer registration book",
+          "description": "Register a holding with the township agriculture office so seed and fertilizer lists include the farm."
+        },
+        {
+          "name": "Livestock movement paper",
+          "description": "Obtain the paper required to move cattle between townships or into a market."
+        },
+        {
+          "name": "Irrigation turn request",
+          "description": "Ask the irrigation desk for a turn on a government canal during the planting window."
+        }
+      ],
+      "commonIssues": [
+        "Farmer book still in the previous owner's name",
+        "Movement paper refused at the district checkpoint",
+        "Canal turn missed because the township list was closed"
+      ],
+      "documentTips": [
+        "Land-use papers or the village-tract confirmation must match the plot the farmer claims.",
+        "Livestock papers need the last vaccination note from the township veterinary staff."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a farm holding",
+          "steps": [
+            {
+              "title": "Identify the village tract",
+              "body": "The agriculture officer files the holding under the township and village tract, not under a market town alone."
+            },
+            {
+              "title": "Show who works the land",
+              "body": "Bring the household list and any lease or right-to-work note the tract administrator issued."
+            },
+            {
+              "title": "Collect the farmer book",
+              "body": "Seed lists for the next season use the number written in that book."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-communications",
+      "name": "Ministry of Transport and Communications",
+      "icon": "Bus",
+      "description": "Union ministry covering road transport, the inland water fleet, posts, and telecommunications licensing rather than a single driver-licence counter.",
+      "services": [
+        {
+          "name": "Road transport business licence",
+          "description": "Apply for a licence to run a bus or truck service on a named route."
+        },
+        {
+          "name": "Vehicle inspection booking",
+          "description": "Book the inspection the road-transport office requires before a commercial vehicle stays on the road."
+        },
+        {
+          "name": "Telecom service complaint",
+          "description": "Lodge a service complaint against a licensed operator through the communications side of the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Route licence still names a retired owner",
+        "Inspection station booked in the wrong district",
+        "Operator complaint closed with no reference number"
+      ],
+      "documentTips": [
+        "Commercial vehicle files need the company or owner scrutiny card and the last inspection sheet.",
+        "Route maps should name the townships the vehicle actually serves."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a road-transport business licence",
+          "steps": [
+            {
+              "title": "Name the route",
+              "body": "List the townships and the district where the bus or truck is based."
+            },
+            {
+              "title": "Attach the last inspection",
+              "body": "The road-transport office will not renew a licence on an expired inspection sheet."
+            },
+            {
+              "title": "Pay at the township transport counter",
+              "body": "Keep the receipt with the licence number for roadside checks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
